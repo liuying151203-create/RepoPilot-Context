@@ -23,3 +23,17 @@ multiple coding-agent harnesses.
 
 The detailed migration plan currently lives in
 `RepoPilot-Agent/docs/EXTRACTION_PLAN.md`.
+
+## Development
+
+The project uses Python 3.12+, `uv`, Ruff, Pyright, pytest, and pre-commit.
+
+```bash
+make build
+make lint
+make test
+```
+
+Development is intentionally staged. The first milestone contains only stable
+contracts and repository identity; external providers and agent-harness adapters
+are added after those deterministic foundations are tested.
