@@ -15,4 +15,3 @@ lint:
 
 test:
 	uv run pytest
-

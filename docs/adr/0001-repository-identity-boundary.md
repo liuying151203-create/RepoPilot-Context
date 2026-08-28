@@ -54,4 +54,3 @@ Repository paths are local registration metadata and are not part of portable
 repository identity when a remote exists. Provider error details are sanitized
 before they cross a client or transport boundary. Credentials and private host
 paths must not be stored in provider attempts, logs, or public API payloads.
-
