@@ -37,3 +37,18 @@ make test
 Development is intentionally staged. The first milestone contains only stable
 contracts and repository identity; external providers and agent-harness adapters
 are added after those deterministic foundations are tested.
+
+## Identity flow
+
+```text
+Git workspace
+  ├─ canonical remote ────────────────> repository_id
+  ├─ repository_id + worktree path ───> workspace_id
+  └─ repository_id + HEAD + dirty hash
+       + parser/provider versions ─────> snapshot_id
+```
+
+This separation lets conversations share repository knowledge without treating
+their writable worktrees as the same workspace. See
+[`docs/adr/0001-repository-identity-boundary.md`](docs/adr/0001-repository-identity-boundary.md)
+for the decision and trade-offs.
