@@ -24,6 +24,7 @@ from repopilot_context.identity import (
     resolve_repository_snapshot,
 )
 from repopilot_context.providers import RepositoryContextProvider
+from repopilot_context.redaction import sanitize_error_detail
 
 __all__ = [
     "Capability",
@@ -46,4 +47,5 @@ __all__ = [
     "canonicalize_repository_remote",
     "resolve_repository_identity",
     "resolve_repository_snapshot",
+    "sanitize_error_detail",
 ]
