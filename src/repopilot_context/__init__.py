@@ -16,6 +16,13 @@ from repopilot_context.contracts import (
     RepositorySnapshot,
     WorkspaceIdentity,
 )
+from repopilot_context.identity import (
+    RepositoryResolutionError,
+    ResolvedRepository,
+    canonicalize_repository_remote,
+    resolve_repository_identity,
+    resolve_repository_snapshot,
+)
 from repopilot_context.providers import RepositoryContextProvider
 
 __all__ = [
@@ -32,6 +39,11 @@ __all__ = [
     "ProviderErrorCategory",
     "RepositoryContextProvider",
     "RepositoryIdentity",
+    "RepositoryResolutionError",
     "RepositorySnapshot",
+    "ResolvedRepository",
     "WorkspaceIdentity",
+    "canonicalize_repository_remote",
+    "resolve_repository_identity",
+    "resolve_repository_snapshot",
 ]
