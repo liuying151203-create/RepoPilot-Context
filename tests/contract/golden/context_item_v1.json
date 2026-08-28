@@ -1,0 +1,14 @@
+{
+  "confidence": 0.9,
+  "evidence": "Defines the repository identity resolver",
+  "freshness": "current",
+  "line_end": 42,
+  "line_start": 12,
+  "path": "src/repopilot_context/identity.py",
+  "provider": "local",
+  "relevance_reason": "Matches repository identity",
+  "schema_version": 1,
+  "snapshot_id": "snap_0123456789abcdef0123456789abcdef",
+  "symbol": "resolve_repository_identity"
+}
+
