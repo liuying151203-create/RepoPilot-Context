@@ -1,0 +1,25 @@
+# RepoPilot Context
+
+RepoPilot Context is the agent-neutral repository intelligence service extracted
+from RepoPilot-Agent. It provides stable repository identity, indexing lifecycle,
+code retrieval, dependency and impact evidence, and durable project context to
+multiple coding-agent harnesses.
+
+## Boundaries
+
+- The core service does not import OpenHands, OpenCode, Pi, or SWE-agent.
+- Harness integrations are thin clients or adapters.
+- The service returns repository evidence; it does not edit code or execute
+  arbitrary shell commands for an agent.
+- Local indexing is the deterministic baseline. Sourcebot and Potpie are optional
+  providers behind the same contract.
+
+## Planned first milestone
+
+1. Define versioned repository, workspace, snapshot, and context contracts.
+2. Add repository identity and provider contract tests.
+3. Extract the local provider behind in-process and HTTP clients.
+4. Integrate RepoPilot-Agent through a thin OpenHands adapter.
+
+The detailed migration plan currently lives in
+`RepoPilot-Agent/docs/EXTRACTION_PLAN.md`.
